@@ -1,11 +1,9 @@
 # Introducing
 Hey people! You want to learn about how it works? You are at the right place.
 
-***
 
 ![Header](https://repository-images.githubusercontent.com/359228221/0d02d880-a109-11eb-9fc2-dbcf1354b28a)
 
-***
 
 ## About us
 You want to learn more about us?
